@@ -1,4 +1,6 @@
-# Detecção de Gestos em Libras - Versão Corrigida
+# Detecção de Gestos em Libras - EM DESENVOLVIMENTO
+
+
 
 Este é um projeto de detecção de gestos em Linguagem de Sinais Brasileira (Libras) utilizando MediaPipe e OpenCV.
 
@@ -104,3 +106,6 @@ pip install -r requirements.txt
 ## Autor
 
 Projeto de detecção de gestos em Libras com MediaPipe e OpenCV.
+
+[Nayderson Silva de Oliveira]
+[Arthur Felipe dos Santos] 
