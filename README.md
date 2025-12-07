@@ -107,5 +107,5 @@ pip install -r requirements.txt
 
 Projeto de detecção de gestos em Libras com MediaPipe e OpenCV.
 
-[Nayderson Silva de Oliveira]
-[Arthur Felipe dos Santos] 
+Nayderson Silva de Oliveira |
+Arthur Felipe dos Santos
